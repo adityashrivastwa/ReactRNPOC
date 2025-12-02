@@ -1,0 +1,11 @@
+{
+  "name": "shared",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+  "start": "http-server . -p 8085 --cors"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
